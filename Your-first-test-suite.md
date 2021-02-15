@@ -1,4 +1,26 @@
-# abc
+### Methods of attaching tests to the test suite
+
+```php
+$suite->attach($test);
+```
+or 
+
+```php
+$suite->attach([$test1, $test2);
+```
+
+or
+
+```php
+$suite->attach(Test1::class);
+```
+
+and finally
+
+```php
+$suite->attach([Test1::class, Test2:class]);
+```
+
 
 ```php
 <?php
