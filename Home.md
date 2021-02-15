@@ -14,6 +14,10 @@ If you are a pentester you are most likely to be familiar with the process of te
 
 For example, you can create a test suite for every kind of information gathering and let the tests rate the information found by a short and have the test suite reporting back to you what the probability is of this target being vulnerable for any kinds of exploits.
 
+### Other cases
+
+I am pretty sure you can think of some other cases yourself. The fact is that everything you can test you can write a test suite for. If you came up with a great use case let me know :) 🥇 
+
 ## Developing a test
 
 When developing version 2 I made sure to make it more developer-friendly than the first version.
