@@ -8,6 +8,10 @@ Redbox Testsuite allows you to batch process student like tests in a Suite of te
 
 if you are creating student tests you can use this package to create a suite of tests that assess the student by asking them the questions.
 
+### Marketing surveys 
+
+If you are like me, you might be answering marketing surveys for a little money on the side. These surveys are basically a set of tests in a test suite. You can easily create these with Redbox-testsuite.
+
 ### Pen testing
 
 If you are a pentester you are most likely to be familiar with the process of tethering information before you start finding holes in your target. This process of information gathering can be automated with this package. 
