@@ -29,4 +29,4 @@ When developing Redbox-testsuite I made sure that first of all, it was developer
 Here are a few hints.
 
 - [Adding a test to your Test Suite](create_single_test)
-
+- [Adding multiple tests to your Test Suite](create_multiple_tests)
