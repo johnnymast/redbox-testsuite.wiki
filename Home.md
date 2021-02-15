@@ -31,7 +31,7 @@ Here are a few hints about tests.
 - [Write your first test suite](Your-first-test-suite)
 - [Sharing data between tests and test suite(s)](developing_containers)
 
-Some other information
+Here is some more information about tests.
 
 - [Adding a test to your Test Suite](create_single_test)
 - [Adding multiple tests to your Test Suite](create_multiple_tests)
