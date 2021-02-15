@@ -1,24 +1,30 @@
+A test suite is simply a container of tests relating to one subject. 
+
 ### Methods of attaching tests to the test suite
 
+Every test suite uses the Observer pattern ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) to allow you to attach (or detach) tests to your test suite. 
+
+Single test:
 ```php
 $suite->attach($test);
 ```
-or 
+
+Multiple tests:
 
 ```php
 $suite->attach([$test1, $test2);
 ```
 
-or
+Tests by class name:
 
 ```php
 $suite->attach(Test1::class);
 ```
 
-and finally
+or a mix between both above methods
 
 ```php
-$suite->attach([Test1::class, Test2:class]);
+$suite->attach([Test1::class, $test2]);
 ```
 
 
