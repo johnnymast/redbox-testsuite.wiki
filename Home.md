@@ -28,7 +28,7 @@ When developing Redbox-testsuite I made sure that first of all, it was developer
 
 Here are a few hints about tests.
 
-- [Creating your first test](your first tests)
+- [Creating your first test](your_first_tests)
 - [Adding a test to your Test Suite](create_single_test)
 - [Adding multiple tests to your Test Suite](create_multiple_tests)
 - [Adding tests by classname and anonymous tests](annon_classes_and_classes)
