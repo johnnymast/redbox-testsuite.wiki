@@ -1,3 +1,4 @@
+```php
 <?php
 
 /**
@@ -113,3 +114,4 @@ echo "Percentage complete: ".$test->score->percentage()."\n";
  * Total suite score: 2
  * Percentage complete: 50
  */
+```
