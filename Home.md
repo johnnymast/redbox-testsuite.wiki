@@ -28,7 +28,7 @@ When developing Redbox-testsuite I made sure that first of all, it was developer
 
 Here are a few hints about tests.
 
-- [Write your first test suite](your_first_testsuite)
+- [Write your first test suite](Your-first-test-suite)
 - [Sharing data between tests and test suite(s)](developing_containers)
 
 Some other information
