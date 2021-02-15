@@ -1,12 +1,17 @@
 A test suite is simply a container of tests relating to one subject. Every test suite uses the Observer pattern ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) that allows you to add (or detach) tests to your test suite.
 
-## Using TestSuite as a base class
+## Extending the TestSuite class
+
+
 
 ### Overwriting beforeTest() or afterTest()
 
 If you need a little bit or more control
 
 
+## Using containers
+
+## Creating custom containers
 
 
 
