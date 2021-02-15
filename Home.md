@@ -24,5 +24,9 @@ I am pretty sure you can think of some other cases yourself. The fact is that ev
 
 ## Developing a test
 
-When developing version 2 I made sure to make it more developer-friendly than the first version.
+When developing Redbox-testsuite I made sure that first of all, it was developer-friendly.
+
+Here are a few hints.
+
+- [Adding a test to your Test Suite](create_single_test)
 
