@@ -2,11 +2,12 @@ A test suite is simply a container of tests relating to one subject. Every test 
 
 ## Extending the TestSuite class
 
+While the TestSuite class provides the most basic functionally for your testing needs there might be situations where you want to extend the functionality of it. The TestSuite class is designed to be used as a standalone class but also as a base class for your own custom testing suites.
 
 
 ### Overwriting beforeTest() or afterTest()
 
-If you need a little bit or more control
+If you need a little bit or more control you can overwrite the beforeTes() and afterTest() methods. These will allow you to massage information before or after every single test,
 
 
 ## Using containers
