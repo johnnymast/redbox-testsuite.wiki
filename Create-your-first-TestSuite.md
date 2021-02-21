@@ -234,3 +234,13 @@ or a mix between both above methods
 $suite->attach([Test1::class, $test2]);
 ```
 
+### Detaching tests from your test suite
+
+The Observer design pattern comes with a detach function as well ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)). 
+
+Unlike ***attach*** who offers broad functionality for attaching multiple tests the ***detach*** function only allows for the detaching of a single test (this might change later). 
+
+Detach a test:
+```php
+$suite->detach($test);
+```
