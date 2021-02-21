@@ -136,3 +136,4 @@ echo "Percentage complete: ".$test->score->percentage()."%\n";
 
 ```
 
+In this example, we extended the functionally from [Create your first TestSuite](https://github.com/johnnymast/redbox-testsuite/wiki/Create-your-first-TestSuite) to using ***afterCreation()*** where we prepare the answers and loop over them in the run function. 
