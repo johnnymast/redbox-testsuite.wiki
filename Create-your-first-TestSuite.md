@@ -11,11 +11,28 @@ use Redbox\Testsuite\TestCase;
 
 $suite = new TestSuite();
 ```
+
+Your first TestSuite is now created. But a TestSuite is nothing without any tests. So let's dive into the creation of your first test.
+
 While the TestSuite class provides the most basic functionally for your testing needs there might be situations where you want to extend the functionality of it. The TestSuite class is designed to be used as a standalone class but also as a base class for your own custom testing suites.
 
 
 
+### Create and Attach your first test
 
+Every test is will have to extend the Abstract class ***Redbox\Testsuite\TestCase***. This abstract class requires you to add 3 methods to your instance of the class.
+
+```php
+public function minScore();
+```
+
+```php
+public function maxScore();
+```
+
+```php
+public function run(ContainerInterface $container);
+```
 
 ### Methods of attaching tests to the test suite
 
