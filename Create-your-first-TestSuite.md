@@ -2,8 +2,15 @@ First things first before we start. Think of a TestSuite as a collection of test
 
 Every TestSuite you create will extend the ***Redbox\Testsuite\TestSuite*** base class. The TestSuite class uses the Observer pattern ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) that allows you to add (or detach) tests to your test suite.
 
-## Extending the TestSuite class
+## Create your first TestSuite
 
+```php
+use Redbox\Testsuite\Interfaces\ContainerInterface;
+use Redbox\Testsuite\TestSuite;
+use Redbox\Testsuite\TestCase;
+
+$suite = new TestSuite();
+```
 While the TestSuite class provides the most basic functionally for your testing needs there might be situations where you want to extend the functionality of it. The TestSuite class is designed to be used as a standalone class but also as a base class for your own custom testing suites.
 
 
