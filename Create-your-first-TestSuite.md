@@ -1,3 +1,5 @@
+First things first before we start. Think of a TestSuite as a collection of tests that will be run one by one and make up a score after the TestSuite has run. Every test within the TestSuite is responsible for the test scores (and optional motivations for the score).
+
 A test suite is simply a container of tests relating to one subject. Every test suite uses the Observer pattern ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) that allows you to add (or detach) tests to your test suite.
 
 ## Extending the TestSuite class
