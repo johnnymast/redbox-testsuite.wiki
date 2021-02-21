@@ -2,6 +2,24 @@
 
 Redbox Testsuite allows you to batch process student like tests in a Suite of tests and collect the results from the suite.
 
+## Developing a test
+
+When developing Redbox-testsuite I made sure that first of all, it was developer-friendly.
+
+Here are a few hints about tests.
+
+- [Write your first test suite](Create-your-first-TestSuite)
+- [Advancing your tests](Advancing-Your-Tests)
+- [Sharing data between tests and test suite(s)](developing_containers)
+
+Here is some more information about tests.
+
+- [Adding a test to your Test Suite](create_single_test)
+- [Adding multiple tests to your Test Suite](create_multiple_tests)
+- [Adding tests by classname and anonymous tests](annon_classes_and_classes)
+
+
+
 ## Usecases
 
 ### School related tests
@@ -21,22 +39,3 @@ For example, you can create a test suite for every kind of information gathering
 ### Other cases
 
 I am pretty sure you can think of some other cases yourself. The fact is that everything you can test you can write a test suite for. If you came up with a great use case let me know :) 🥇 
-
-## Developing a test
-
-When developing Redbox-testsuite I made sure that first of all, it was developer-friendly.
-
-Here are a few hints about tests.
-
-- [Write your first test suite](Create-your-first-TestSuite)
-- [Advancing your tests](Advancing-Your-Tests)
-- [Sharing data between tests and test suite(s)](developing_containers)
-
-Here is some more information about tests.
-
-- [Adding a test to your Test Suite](create_single_test)
-- [Adding multiple tests to your Test Suite](create_multiple_tests)
-- [Adding tests by classname and anonymous tests](annon_classes_and_classes)
-
-
-We also have 
