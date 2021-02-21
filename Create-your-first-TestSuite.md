@@ -10,15 +10,6 @@ While the TestSuite class provides the most basic functionally for your testing 
 If you need a little bit or more control you can overwrite the beforeTes() and afterTest() methods. These will allow you to massage information before or after every single test,
 
 
-## Using containers
-
-## Creating custom containers
-
-
-
-
-
-
 ### Methods of attaching tests to the test suite
 
 Every test suite uses the Observer pattern ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) to allow you to attach (or detach) tests to your test suite. 
@@ -157,3 +148,7 @@ echo "Total suite score: ".$suite->getScore()."\n";
 echo "Percentage complete: ".$test->score->percentage()."%\n";
 
 ```
+
+## Using containers
+
+## Creating custom containers
