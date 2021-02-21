@@ -206,12 +206,9 @@ Total suite score: 2
 Percentage complete: 50%
 ```
 
-### Methods of attaching tests to the test suite 
+### Attach your test to your TestSuite
 
-In the above example, you see how we ***attach*** an instance of ***SingleTestCase*** to the TestSuite and then we ruin the TestSuite.
-
-
-Every test suite uses the Observer pattern ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) to allow you to attach (or detach) tests to your test suite.
+In the above example, you see how we ***attach*** an instance of ***SingleTestCase*** to the TestSuite and then we ruin the TestSuite. There are multiple ways of attaching tests to your TestSuite, let's go over them.
 
 
 Single test:
