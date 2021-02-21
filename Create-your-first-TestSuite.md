@@ -25,18 +25,23 @@ Every test is will have to extend the Abstract class ***Redbox\Testsuite\TestCas
 ```php
 public function minScore();
 ```
+The ***minScore()*** will require you to return the minimum amount of points that can be scored in this test. Often this will just be 0 because all answers were incorrect.
 
 ```php
 public function maxScore();
 ```
+The ***maxScore()*** will require you to return the maximum amount of points that can be scored in this test. As the name suggests this indicates the ceiling of the number of points to score for this test. The value returned by ***maxScore()*** will also be used to calculate the score percentage for the test.
 
 ```php
 public function run(ContainerInterface $container);
 ```
 
+This function will be called by the TestSuite to start running the tests. Run will have one parameter, the ***$container** parameter is passed from the TestSuite down to the test. The test container can be used to share data between tests and the TestSuite.
+
 ### Methods of attaching tests to the test suite
 
-Every test suite uses the Observer pattern ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) to allow you to attach (or detach) tests to your test suite. 
+Every test suite uses the Observer pattern ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) to allow you to attach (or detach) tests to your test suite.
+
 
 Single test:
 ```php
