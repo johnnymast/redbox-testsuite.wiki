@@ -91,6 +91,7 @@ Let's start by writing out the first functional test and attach it to the TestSu
 (This is single.php from the examples folder)
 
 ```php
+<?PHP
 
 /**
  * Single.php
