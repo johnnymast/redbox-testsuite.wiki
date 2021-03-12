@@ -10,7 +10,7 @@ Containers are the way for the TestSuite and its tests to share information with
 | ```set(string $key, $value)``` | Store the information stored in ```$value``` with key ```$key``` |   void |
 | ```has(string $key): bool``` | Check if information exist stored with ```$key``` | true or false |
 | ```forget(string $key)``` | Forget about information stored with ```$key``` |   void |
-<br />
+
 Let's see how these functions can be used in your tests. 
 <br /><br />
 ```test```
