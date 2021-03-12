@@ -88,4 +88,125 @@ interface ContainerInterface
 ```
 
 Let's implement these 4 functions in a custom container that we will call ```SessionContainer```. This ```SessionContainer``` class store the keys and values in the session.
- 
+
+
+```
+<?PHP
+
+use Redbox\Testsuite\Interfaces\ContainerInterface;
+use Redbox\Testsuite\TestSuite;
+use Redbox\Testsuite\TestCase;
+
+class SessionContainer implements ContainerInterface
+{
+    /**
+     * SessionContainer constructor.
+     */
+    public function __construct()
+    {
+        if (session_status() !== PHP_SESSION_ACTIVE) {
+            session_start();
+        }
+    }
+
+    /**
+     * Check to see if any information has been stored in the
+     * container using the provided key.
+     *
+     * @param string $key The identification key.
+     *
+     * @return bool
+     */
+    public function has(string $key): bool
+    {
+        return (isset($_SESSION[$key]) == true);
+    }
+
+    /**
+     * Return a value from the container with a key.
+     *
+     * @param string $key The identification key.
+     *
+     * @return mixed|bool
+     */
+    public function get(string $key)
+    {
+        if ($this->has($key) == true) {
+            return $_SESSION[$key];
+        }
+    }
+
+    /**
+     * Store a value in the container indicated by this key.
+     *
+     * @param string $key   The identification key.
+     * @param mixed  $value The value for the $key.
+     *
+     * @return void
+     */
+    public function set(string $key, $value)
+    {
+        $_SESSION[$key] = $value;
+    }
+
+    /**
+     * Forget a value in the container by this key.
+     *
+     * @param string $key The key to forget.
+     *
+     * @return void
+     */
+    public function forget(string $key)
+    {
+        if ($this->has($key)) {
+            unset($_SESSION[$key]);
+        }
+    }
+}
+
+/**
+ * This demo uses our custom container.
+ */
+class TestClass extends TestCase {
+
+    /**
+     * Tell the TesCase what the
+     * min reachable score is.
+     *
+     * @var int
+     */
+    protected int $minscore = 0;
+
+    /**
+     * Tell the TesCase what the
+     * max reachable score is.
+     *
+     * @var int
+     */
+    protected int $maxscore = 10;
+
+    /**
+     * Run the test.
+     *
+     * @param ContainerInterface $container The storage container for the TestSuite.
+     *
+     * @return void
+     */
+    public function run(ContainerInterface $container)
+    {
+        echo "Your name is: ".$container->get('name');
+    }
+}
+
+
+
+$container = new SessionContainer();
+$container->set('name', 'Johnny Mast');
+
+$suite = new TestSuite();
+$suite->setContainer($container)
+    ->attach(TestClass::class)
+    ->run();
+
+echo "\n";
+print_r($_SESSION);
