@@ -78,16 +78,11 @@ class EmptyTest extends TestCase
         // Nothing here yet
     }
 }
-
-
-$suite = new TestSuite();
-$suite->attach(EmptyTest::class)
-    ->run();
-```
+``` 
 
 Let's start by writing out the first functional test and attach it to the TestSuite. The test below will have an extra function called ***checkAnswer*** that will increase the score by 1 if the passed parameter ***$correct*** was true or does nothing if ***$correct*** was false.
 
-(This is single.php from the examples folder)
+(This is single.php from the demo folder)
 
 ```php
 <?php
@@ -115,32 +110,26 @@ use Redbox\Testsuite\TestSuite;
 use Redbox\Testsuite\TestCase;
 
 /**
- * Class SingleTest
+ * Class SingleTestCase 
  */
 class SingleTestCase extends TestCase
 {
     
     /**
-     * Required function for tests indicating
-     * the minimal score for this test.
+     * Tell the TesCase what the
+     * min reachable score is.
      *
-     * @return int
+     * @var int
      */
-    public function minScore(): int
-    {
-        return 0;
-    }
-    
+    protected int $minscore = 0;
+
     /**
-     * Required function for tests indicating
-     * the maximum score for this test.
+     * Tell the TesCase what the
+     * max reachable score is.
      *
-     * @return int
+     * @var int
      */
-    public function maxScore(): int
-    {
-        return 4;
-    }
+    protected int $maxscore = 10;
     
     /**
      * Demo function for answering demo questions.
