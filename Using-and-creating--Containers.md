@@ -210,3 +210,4 @@ $suite->setContainer($container)
 
 echo "\n";
 print_r($_SESSION);
+```
