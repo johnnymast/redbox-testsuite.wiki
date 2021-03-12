@@ -10,11 +10,11 @@ Containers are the way for the TestSuite and its tests to share information with
 | ```set(string $key, $value)``` | Store the information stored in ```$value``` with key ```$key``` |   void |
 | ```has(string $key): bool``` | Check if information exist stored with ```$key``` | true or false |
 | ```forget(string $key)``` | Forget about information stored with ```$key``` |   void |
+<br />
+Let's see how these functions can be used in your tests. 
+<br /><br />
 
-Let's see how these functions can be used in your tests. I will cut the code short and focus on the run function in this test.
-
-
-```php
+```PHP
 
     /**
      * Demo function for answering demo questions.
@@ -56,21 +56,15 @@ Let's see how these functions can be used in your tests. I will cut the code sho
         }
     }
 ```
+<br />
+The snippet above sets the answers for the test in AfterCreation() [more information](here)
 
+## Access containers from outside tests
 
 ```php
-
-/**
- * Create a test suite and attach the test.
- */
 $suite = new TestSuite();
-$suite->attach($testInstance);
-
-$suite->getContainer()->set('words', ["Hello", "2021", "How", "Are", "You?"]);
-
-$suite->run();
+$suite->getContainer()->set('name', 'Johnny Mast');
 ```
-
 
 ## Creating custom containers
 
