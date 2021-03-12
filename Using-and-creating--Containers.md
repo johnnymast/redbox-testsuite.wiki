@@ -58,14 +58,17 @@ Let's see how these functions can be used in your tests.
     }
 
 ```
+
+```test```
+
 <p>
-The snippet above prepares the answers for the test in function ```afterCreation``` and adds them to the container with the key ```answers```. Then when the ```run``` function is called it reads the values and uses them in the test.
+The snippet above prepares the answers for the test in function ```afterCreation()``` and adds them to the container with the key ```answers```. Then when the ```run``` function is called it reads the values and uses them in the test.
  
 </p>
 
 ### Access containers from outside tests
 
-The container for your tests suite can also be accessed from outside your tests. If you look at the example below we set my name to the key ```name`` so that the container or tests inside can access this value.
+The container for your tests suite can also be accessed from outside your tests. If you look at the example below we set my name to the key ```name``` so that the container or tests inside can access this value.
 
 ```php
 $suite = new TestSuite();
