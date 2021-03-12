@@ -6,7 +6,7 @@ Containers are the way for the TestSuite and its tests to share information. A c
 
 | Function        | Description           | Returns|
 | ------------- |:-------------|:-----|
-| ```get(string $key):mixed```| right-aligned | mixed or false|
+| ```get(string $key):mixed```| Return the information stored with key ```$key``` | mixed or false|
 | ```set(string $key, $value)``` | Store the information stored in ```$value``` with key ```$key``` |   void |
 | ```has(string $key): bool``` | Check if information exist stored with ```$key``` | true or false |
 | ```forget(string $key)``` | Forget about information stored with ```$key``` |   void |
