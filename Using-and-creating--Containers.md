@@ -14,7 +14,7 @@ Containers are the way for the TestSuite and its tests to share information with
 Let's see how these functions can be used in your tests. 
 <br /><br />
 
-```PHP
+```php
 
     /**
      * Demo function for answering demo questions.
@@ -56,8 +56,9 @@ Let's see how these functions can be used in your tests.
         }
     }
 ```
+
 <br />
-The snippet above sets the answers for the test in AfterCreation() [more information](here)
+The snippet above prepares the answers for the test in AfterCreation() and adds them to the container with the key ```answers```. 
 
 ## Access containers from outside tests
 
