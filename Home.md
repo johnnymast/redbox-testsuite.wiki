@@ -13,6 +13,11 @@ Here are a few hints about tests.
 - [Using and creating Containers](Using-and-creating-Containers)
 - [Create your first TestSuite](Create-your-first-TestSuite)
 
+More advanced topics
+
+- [Extending Testsuites](Extending-Testsuites)
+
+
 ## Usecases
 
 ### School related tests
