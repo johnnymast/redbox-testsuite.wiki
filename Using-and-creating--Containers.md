@@ -215,7 +215,7 @@ echo "\n";
 print_r($_SESSION);
 ```
 
-The above example will output.
+This will output
 
 ```
 Your name is: Johnny Mast
