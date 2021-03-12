@@ -4,13 +4,15 @@ If you want to customize your TestSuite you can choose to extend the ```Redbox\T
 ```php
 public function beforeTest();
 ```
-The ```$beforeTest``` method will be called from the ```run``` method before every test in the suite.
+The ```beforeTest()``` method will be called from the ```run``` method before every test in the suite.
 
 ```php
 public function afterTest();
 ```
-The ```$beforeTest``` method will be called from the ```run``` method after every test in the suite.
+The ```afterTest()``` method will be called from the ```run``` method after every test in the suite.
 
+
+## A demonstration
 
 ```php
 
