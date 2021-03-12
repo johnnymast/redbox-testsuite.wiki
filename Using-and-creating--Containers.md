@@ -56,7 +56,7 @@ Let's see how these functions can be used in your tests.
 ```
 
 <p>
-The snippet above prepares the answers for the test in ```afterCreation()``` and adds them to the container with the key ```answers```. 
+The snippet above prepares the answers for the test in ```afterCreation``` and adds them to the container with the key ```answers```. 
 </p>
 
 ## Access containers from outside tests
