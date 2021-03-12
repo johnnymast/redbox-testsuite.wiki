@@ -110,11 +110,11 @@ use Redbox\Testsuite\TestSuite;
 use Redbox\Testsuite\TestCase;
 
 /**
- * Class SingleTestCase 
+ * Class SingleTestCase
  */
 class SingleTestCase extends TestCase
 {
-    
+
     /**
      * Tell the TesCase what the
      * min reachable score is.
@@ -129,8 +129,8 @@ class SingleTestCase extends TestCase
      *
      * @var int
      */
-    protected int $maxscore = 10;
-    
+    protected int $maxscore = 4;
+
     /**
      * Demo function for answering demo questions.
      *
@@ -144,7 +144,7 @@ class SingleTestCase extends TestCase
             $this->score->increment(1);
         }
     }
-    
+
     /**
      * Run the test.
      *
