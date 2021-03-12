@@ -2,10 +2,11 @@ If you understand the basics as described on this page [Create your first TestSu
 
 ## Preparing your tests
 
+In some cases, you might want to prepare for your test before it 
 
 ### afterCreation
 
-The ***Redbox\Testsuite\TestCase*** has one overwritable function called ***afterCreation()***. You can overwrite ***afterCreation()*** prepare the data in you're TestCase. Let's create a Test that uses this function.
+The ***Redbox\Testsuite\TestCase*** has one overwritable function called ***afterCreation()***. You can overwrite ***afterCreation()***  and use it to prepare or initialize your test. In the example below you see a test class called ***AfterCreationTest***, it uses the function ***afterCreation()*** to prepare answers for this test.
 
 ```php
 <?php
