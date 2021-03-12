@@ -59,12 +59,8 @@ Let's see how these functions can be used in your tests.
 
 ```
 
-```test```
-
-<p>
 The snippet above ```test``` prepares the answers for the test in function ```afterCreation()``` and adds them to the container with the key ```answers```. Then when the ```run``` function is called it reads the values and uses them in the test.
  
-</p>
 
 ### Access containers from outside tests
 
