@@ -47,7 +47,7 @@ Below is a barebones test that will not do anything yet.
 /**
  * Class DemoTest
  */
-class DemoTest extends TestCase
+class Empty extends TestCase
 {
     
 /**
@@ -85,7 +85,7 @@ Let's start by writing out the first functional test and attach it to the TestSu
 (This is single.php from the examples folder)
 
 ```php
-<?PHP
+<?php
 
 /**
  * Single.php
