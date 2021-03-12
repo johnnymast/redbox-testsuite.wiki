@@ -1,5 +1,5 @@
 
-If you want to customize your TestSuite you can choose to extend the ```Redbox\Testsuite\TestSuite```. For your comfort, the ```Redbox\Testsuite\TestSuite```is two convenient methods that you can overwrite in your own class.
+If you want to customize your TestSuite you can choose to extend the ```Redbox\Testsuite\TestSuite```. For your comfort, the ```Redbox\Testsuite\TestSuite``` has two convenient methods that you can overwrite in your own class.
 
 ```php
 public function beforeTest();
