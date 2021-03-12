@@ -20,7 +20,7 @@ While the TestSuite class provides the most basic functionally for your testing 
 
 ### Create and Attach your first test
 
-Every test is will have to extend the Abstract class ***Redbox\Testsuite\TestCase***. This abstract class requires you to add 2 properties and 1 method to your instance of the class.
+Every test will have to extend the Abstract class ***Redbox\Testsuite\TestCase***. This abstract class requires you to add 2 properties and 1 method to your instance of the class.
 
 ```php
 protected int $minscore = 0;
