@@ -30,7 +30,7 @@ You will set the ```$minscore``` property to the minimum amount of points that c
 ```php
 protected int $maxscore = 0;
 ```
-You will set ```$maxscore``` property to the maximum amount of points that can be scored in this test. As the name suggests this indicates the ceiling of the number of points to score for this test. The ```$maxscore`` property will also be used to calculate the score percentage for the test.
+You will set ```$maxscore``` property to the maximum amount of points that can be scored in this test. As the name suggests this indicates the ceiling of the number of points to score for this test. The ```$maxscore``` property will also be used to calculate the score percentage for the test.
 
 ```php
 public function run(ContainerInterface $container);
