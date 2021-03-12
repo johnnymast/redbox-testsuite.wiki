@@ -17,15 +17,29 @@ Let's see how these functions can be used in your tests. I will cut the code sho
 ```php
 
     /**
+     * Demo function for answering demo questions.
+     *
+     * @param bool $correct For demo only if the answer is true mark correct.
+     *
+     * @return void
+     */
+    protected function checkAnswer(bool $correct)
+    {
+        if ($correct) {
+            $this->score->increment(1);
+        }
+    }
+
+    /**
      * Demo function show how values are passed.
      *
      * @param string $word Word to echo.
      *
      * @return void
      */
-    protected function say(string $word)
+    protected function AfterCreation(ContainerInterface $container)
     {
-        echo $word."\n";
+        $container->set('answers', [true, true, false]);
     }
 
     /**
@@ -37,15 +51,9 @@ Let's see how these functions can be used in your tests. I will cut the code sho
      */
     public function run(ContainerInterface $container)
     {
-        if ($container->has('words')) {
-            $words = $container->get('words');
-            
-            foreach ($words as $word) {
-                $this->say($word);
-            }
+        foreach ($container->get('answers') as $answer) {
+            $this->checkAnswer($answer);
         }
-        
-        return true;
     }
 ```
 
