@@ -2,7 +2,7 @@
 
 ## Using containers
 
-Containers are the way for the TestSuite and its tests to share information with each other. A container is an object that can store closures (functions) and strings of data. The container will be shared with every test via the functions ***afterCreation()*** and ***run***. Every there are 4 functions that every Container will implement. Let's explain the functions in the table below.
+Containers are the way for the TestSuite and its tests to share information. A container is an object that can store closures (functions) and strings of data. The container will be shared with every test via the functions ***afterCreation()*** and ***run***. Every there are 4 functions that every Container will implement. Let's explain the functions in the table below.
 
 | Function        | Description           | Returns|
 | ------------- |:-------------|:-----|
@@ -12,7 +12,7 @@ Containers are the way for the TestSuite and its tests to share information with
 | ```forget(string $key)``` | Forget about information stored with ```$key``` |   void |
 
 Let's see how these functions can be used in your tests. 
-<p></p>
+
 
 
 ```php
