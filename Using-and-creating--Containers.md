@@ -15,7 +15,6 @@ Let's see how these functions can be used in your tests.
 
 ```php
 
-<?php
     /**
      * Demo function for answering demo questions.
      *
@@ -57,9 +56,8 @@ Let's see how these functions can be used in your tests.
     }
 
 ```
-
 <p>
-The snippet above prepares the answers for the test in ***afterCreation*** and adds them to the container with the key ***answers***.
+The snippet above prepares the answers for the test in function ***afterCreation*** and adds them to the container with the key ***answers***. Then when the ```run``` function is called it reads the values and uses them in the test.
  
 </p>
 
