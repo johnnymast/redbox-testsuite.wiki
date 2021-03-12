@@ -90,8 +90,8 @@ interface ContainerInterface
 Let's implement these 4 functions in a custom container that we will call ```SessionContainer```. This ```SessionContainer``` class store the keys and values in the session.
 
 
-```
-<?PHP
+```php
+<?php
 
 use Redbox\Testsuite\Interfaces\ContainerInterface;
 use Redbox\Testsuite\TestSuite;
