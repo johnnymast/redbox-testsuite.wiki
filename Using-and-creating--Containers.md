@@ -11,6 +11,8 @@ Containers are the way for the TestSuite and its tests to share information. A c
 | ```has(string $key): bool``` | Check if information exist stored with ```$key``` | true or false |
 | ```forget(string $key)``` | Forget about information stored with ```$key``` |   void |
 
+
+### Let's see that in action
 Let's see how these functions can be used in your tests. 
 
 ```php
@@ -61,7 +63,7 @@ The snippet above prepares the answers for the test in function ```afterCreation
  
 </p>
 
-## Access containers from outside tests
+### Access containers from outside tests
 
 The container for your tests suite can also be accessed from outside your tests. If you look at the example below we set my name to the key ```name`` so that the container or tests inside can access this value.
 
