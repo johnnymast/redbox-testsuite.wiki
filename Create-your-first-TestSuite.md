@@ -20,17 +20,17 @@ While the TestSuite class provides the most basic functionally for your testing 
 
 ### Create and Attach your first test
 
-Every test is will have to extend the Abstract class ***Redbox\Testsuite\TestCase***. This abstract class requires you to add 3 methods to your instance of the class.
+Every test is will have to extend the Abstract class ***Redbox\Testsuite\TestCase***. This abstract class requires you to add 2 properties and 1 method to your instance of the class.
 
 ```php
-public function minScore();
+protected int $minscore = 0;
 ```
-The ***minScore()*** will require you to return the minimum amount of points that can be scored in this test. Often this will just be 0 because all answers were incorrect.
+You will set the ```$minscore``` property to the minimum amount of points that can be scored in this test. Often this will just be 0 when all answers were incorrect.
 
 ```php
-public function maxScore();
+protected int $maxscore = 0;
 ```
-The ***maxScore()*** will require you to return the maximum amount of points that can be scored in this test. As the name suggests this indicates the ceiling of the number of points to score for this test. The value returned by ***maxScore()*** will also be used to calculate the score percentage for the test.
+You will set ```$maxscore`` property to the maximum amount of points that can be scored in this test. As the name suggests this indicates the ceiling of the number of points to score for this test. The ```$maxscore`` property will also be used to calculate the score percentage for the test.
 
 ```php
 public function run(ContainerInterface $container);
