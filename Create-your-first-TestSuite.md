@@ -80,7 +80,7 @@ class EmptyTest extends TestCase
 }
 ``` 
 
-Let's start by writing out the first functional test and attach it to the TestSuite. The test below will have an extra function called ***checkAnswer*** that will increase the score by 1 if the passed parameter ***$correct*** was true or does nothing if ***$correct*** was false.
+Let's start by writing out the first functional test and attach it to the TestSuite. The test below will have an extra function called ```checkAnswer()``` that will increase the score by 1 if the passed parameter ```$correct``` was true or does nothing if ```$correct``` was false.
 
 (This is SingleTestCase.php from the examples folder)
 
