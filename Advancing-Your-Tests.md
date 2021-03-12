@@ -37,7 +37,23 @@ use Redbox\Testsuite\TestSuite;
  */
 class AfterCreationTest extends TestCase
 {
-    
+
+    /**
+     * Tell the TesCase what the
+     * min reachable score is.
+     *
+     * @var int
+     */
+    protected int $minscore = 0;
+
+    /**
+     * Tell the TesCase what the
+     * max reachable score is.
+     *
+     * @var int
+     */
+    protected int $maxscore = 10;
+
     /**
      * This array will be filled with answers
      * inside afterCreation.
@@ -45,28 +61,6 @@ class AfterCreationTest extends TestCase
      * @var array
      */
     protected $answers = [];
-    
-    /**
-     * Required function for tests indicating
-     * the minimal score for this test.
-     *
-     * @return int
-     */
-    public function minScore(): int
-    {
-        return 0;
-    }
-    
-    /**
-     * Required function for tests indicating
-     * the maximum score for this test.
-     *
-     * @return int
-     */
-    public function maxScore(): int
-    {
-        return 4;
-    }
     
     /**
      * This function is overwritten from Redbox\Testsuite\TestCase
@@ -78,7 +72,7 @@ class AfterCreationTest extends TestCase
     {
         $this->answers = [true, true, false];
     }
-    
+
     /**
      * Demo function for answering demo questions.
      *
@@ -92,7 +86,7 @@ class AfterCreationTest extends TestCase
             $this->score->increment(1);
         }
     }
-    
+
     /**
      * Run the test.
      *
