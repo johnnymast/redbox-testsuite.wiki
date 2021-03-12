@@ -42,15 +42,15 @@ This function will be called by the TestSuite to start running the tests. Run wi
 
 Below is a barebones test that will not do anything yet. 
 
-```PHP
+```php
 
 /**
- * Class DemoTest
+ * Class EmptyTest.
  */
-class Empty extends TestCase
+class EmptyTest extends TestCase
 {
-    
-/**
+
+    /**
      * Tell the TesCase what the
      * min reachable score is.
      *
@@ -65,7 +65,7 @@ class Empty extends TestCase
      * @var int
      */
     protected int $maxscore = 10;
-       
+
     /**
      * Run the test.
      *
@@ -75,9 +75,14 @@ class Empty extends TestCase
      */
     public function run(ContainerInterface $container)
     {
-         // Nothing here yet
+        // Nothing here yet
     }
 }
+
+
+$suite = new TestSuite();
+$suite->attach(EmptyTest::class)
+    ->run();
 ```
 
 Let's start by writing out the first functional test and attach it to the TestSuite. The test below will have an extra function called ***checkAnswer*** that will increase the score by 1 if the passed parameter ***$correct*** was true or does nothing if ***$correct*** was false.
