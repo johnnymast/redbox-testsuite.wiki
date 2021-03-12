@@ -211,3 +211,13 @@ $suite->setContainer($container)
 echo "\n";
 print_r($_SESSION);
 ```
+
+The above example will output.
+
+```
+Your name is: Johnny Mast
+Array
+(
+    [name] => Johnny Mast
+)
+```
