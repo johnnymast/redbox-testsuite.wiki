@@ -13,7 +13,7 @@ Containers are the way for the TestSuite and its tests to share information with
 <br />
 Let's see how these functions can be used in your tests. 
 <br /><br />
-
+```test```
 ```php
 
     /**
@@ -37,7 +37,7 @@ Let's see how these functions can be used in your tests.
      *
      * @return void
      */
-    protected function AfterCreation(ContainerInterface $container)
+    protected function afterCreation(ContainerInterface $container)
     {
         $container->set('answers', [true, true, false]);
     }
@@ -58,7 +58,7 @@ Let's see how these functions can be used in your tests.
 ```
 
 <br />
-The snippet above prepares the answers for the test in AfterCreation() and adds them to the container with the key ```answers```. 
+The snippet above prepares the answers for the test in ```afterCreation()``` and adds them to the container with the key ``` answers```. 
 
 ## Access containers from outside tests
 
