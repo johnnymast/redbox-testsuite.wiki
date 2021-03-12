@@ -103,7 +103,7 @@ $suite->attach([FirstTest::class, SecondTest::class])
 
 ```
 
-_This example can be found in the examples folder in TestSuiteExtention.php._
+
 
 This will output
 
@@ -113,3 +113,5 @@ afterTest called
 beforeTest called
 afterTest called
 ```
+
+_Above example can be found in the examples folder in TestSuiteExtention.php._
