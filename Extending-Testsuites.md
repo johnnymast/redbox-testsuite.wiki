@@ -103,7 +103,7 @@ $suite->attach([FirstTest::class, SecondTest::class])
 
 ```
 
-_This example can be found in the examples folder._
+_This example can be found in the examples folder in TestSuiteExtention.php._
 
 This will output
 
