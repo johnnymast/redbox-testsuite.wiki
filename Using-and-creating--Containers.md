@@ -74,6 +74,9 @@ $suite->getContainer()->set('name', 'Johnny Mast');
 
 ## Creating custom containers
 
+All containers must implement the ContainerInterface to make sure that they are compatible with Redbox-Testsuite. Let's take a look at the interface
+you will have to implement.
+
 ```php
 interface ContainerInterface
 {
@@ -84,4 +87,5 @@ interface ContainerInterface
 }
 ```
 
-The default container only stores the information for as long as the TestSuite is active. 
+Let's implement these 4 functions in a custom container that we will call SessionContainer. This ```SessionContainer``` class store the keys and values in the session.
+ 
