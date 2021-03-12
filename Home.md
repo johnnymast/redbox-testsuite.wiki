@@ -12,13 +12,6 @@ Here are a few hints about tests.
 - [Advancing your tests](Advancing-Your-Tests)
 - [Sharing data between tests and test suite(s)](developing_containers)
 
-Here is some more information about tests.
-
-- [Adding a test to your Test Suite](create_single_test)
-- [Adding multiple tests to your Test Suite](create_multiple_tests)
-- [Adding tests by classname and anonymous tests](annon_classes_and_classes)
-
-
 
 ## Usecases
 
