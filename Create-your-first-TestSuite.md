@@ -36,7 +36,7 @@ You will set ```$maxscore``` property to the maximum amount of points that can b
 public function run(ContainerInterface $container);
 ```
 
-This function will be called by the TestSuite to start running the tests. Run will have one parameter, the ***$container** parameter is passed from the TestSuite down to the test. The test container can be used to share data between tests and the TestSuite.
+This function will be called by the TestSuite to start running the tests. Run will have one parameter, the ```$container``` parameter is passed from the TestSuite down to the test. The test container can be used to share data between tests and the TestSuite.
 
 ### Your first Test
 
