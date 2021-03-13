@@ -1,4 +1,4 @@
-# Welcome to Redbox-test suite (WORK IN PROGRES)
+# Welcome to Redbox-TestSuite
 
 Redbox Testsuite allows you to batch process student-like tests in a Suite of tests and collect the results from the suite.
 
