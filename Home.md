@@ -24,7 +24,7 @@ I am pretty sure you can think of some other cases yourself. The fact is that ev
 
 ## Developing a test
 
-When developing Redbox-testsuite I made sure that first of all, it was developer-friendly.
+When developing Redbox-testsuite I made sure that first of all, it was developer-friendly. I am pretty sure that you will understand how the package works. But if not here are some pages for you to read.
 
 Here are a few hints about tests.
 
