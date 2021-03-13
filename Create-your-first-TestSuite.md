@@ -51,7 +51,7 @@ class EmptyTest extends TestCase
 {
 
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * min reachable score is.
      *
      * @var int
@@ -59,7 +59,7 @@ class EmptyTest extends TestCase
     protected int $minscore = 0;
 
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * max reachable score is.
      *
      * @var int
@@ -197,7 +197,7 @@ Percentage complete: 50%
 
 ### Attach your test to your TestSuite
 
-In the above example, you see how we ***attach*** an instance of ***SingleTestCase*** to the TestSuite and then we ruin the TestSuite. There are multiple ways of attaching tests to your TestSuite, let's go over them.
+In the above example, you see how we ```attach``` an instance of ```SingleTestCase``` to the TestSuite, and then we run the TestSuite. There are multiple ways of attaching tests to your TestSuite, let's go over them.
 
 
 Single test:
@@ -225,9 +225,9 @@ $suite->attach([Test1::class, $test2]);
 
 ### Detaching tests from your test suite
 
-The Observer design pattern comes with a detach function as well ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)). 
+The Observer design pattern comes with a detach function as well ([more info](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)). 
 
-Unlike ***attach*** who offers broad functionality for attaching multiple tests the ***detach*** function only allows for the detaching of a single test (this might change later). 
+Unlike ```attach``` which offers broad functionality for attaching multiple tests the ```detach``` function only allows for the detaching of a single test (this might change later). 
 
 Detach a test:
 ```php
