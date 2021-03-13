@@ -66,7 +66,7 @@ class TestSuiteExtension extends  TestSuite {
 
 class FirstTest extends TestCase {
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * min reachable score is.
      *
      * @var int
@@ -74,7 +74,7 @@ class FirstTest extends TestCase {
     protected int $minscore = 0;
 
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * max reachable score is.
      *
      * @var int
@@ -98,14 +98,11 @@ class SecondTest extends FirstTest {
 
 }
 
-
-$suite = new TestSuiteExtention();
+$suite = new TestSuiteExtension();
 $suite->attach([FirstTest::class, SecondTest::class])
     ->run();
 
 ```
-
-
 
 This will output
 
@@ -116,4 +113,4 @@ beforeTest called
 afterTest called
 ```
 
-_Above example can be found in the examples folder in TestSuiteExtention.php._
+_Above example can be found in the examples folder in TestSuiteExtension.php._
