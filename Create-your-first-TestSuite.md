@@ -233,3 +233,41 @@ Detach a test:
 ```php
 $suite->detach($test);
 ```
+
+### Getting the results
+
+The TestSuite has a function that allows you to get all the answers from the test. This function is called ```getAnswers()```. This function returns an array of answers and motivations given in tests. 
+
+_See Result.php in the examples for more information
+
+```php
+print_r($suite->getAnswers());
+```
+
+will output
+
+```
+Array
+(
+    [RealTest_0] => Array
+        (
+            [0] => Array
+                (
+                    [score] => 1
+                    [increment] => 0
+                    [motivation] => You are right 5+5=10
+                    [answer] => 10
+                )
+
+            [1] => Array
+                (
+                    [score] => 1
+                    [increment] => 1
+                    [motivation] => You are right this script is created in php.
+                    [answer] => yes
+                )
+
+        )
+
+)
+```
