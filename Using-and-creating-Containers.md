@@ -86,7 +86,7 @@ interface ContainerInterface
 }
 ```
 
-Let's implement these 4 functions in a custom container that we will call ```SessionContainer```. This ```SessionContainer``` class store the keys and values in the session.
+Let's implement these 4 functions in a custom container that we will call ```SessionContainer```. This ```SessionContainer``` class stores the keys and values in the session.
 
 
 ```php
@@ -169,7 +169,7 @@ class SessionContainer implements ContainerInterface
 class TestClass extends TestCase {
 
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * min reachable score is.
      *
      * @var int
@@ -177,7 +177,7 @@ class TestClass extends TestCase {
     protected int $minscore = 0;
 
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * max reachable score is.
      *
      * @var int
