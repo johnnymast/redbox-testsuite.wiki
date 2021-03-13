@@ -1,10 +1,8 @@
 If you understand the basics as described on this page [Create your first TestSuite](https://github.com/johnnymast/redbox-testsuite/wiki/Create-your-first-TestSuite) you advance further.
 
-## Preparing your tests using ***afterCreation***
+## Preparing your tests using ```afterCreation```
 
-In most cases, you might want to prepare some kind of information before your test being run.
-
-The ```Redbox\Testsuite\TestCase``` has one overwritable function called ```afterCreation()```. You can overwrite ```afterCreation()```  and use it to prepare or initialize your test. In the example below you see a test class called ```AfterCreationTest```, it uses the function ```afterCreation()``` to prepare answers for this test.
+In most cases, you might want to prepare some kind of information before your test being run. The ```Redbox\Testsuite\TestCase``` has one overwritable function called ```afterCreation()```. You can overwrite ```afterCreation()```  and use it to prepare or initialize your test. In the example below you see a test class called ```AfterCreationTest```, it uses the function ```afterCreation()``` to prepare answers for this test.
 
 ```php
 <?php
@@ -39,7 +37,7 @@ class AfterCreationTest extends TestCase
 {
 
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * min reachable score is.
      *
      * @var int
@@ -47,7 +45,7 @@ class AfterCreationTest extends TestCase
     protected int $minscore = 0;
 
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * max reachable score is.
      *
      * @var int
@@ -137,4 +135,4 @@ Total suite score: 2
 Percentage complete: 50%
 ```
 
-In this example, we extended the functionally from [Create your first TestSuite](https://github.com/johnnymast/redbox-testsuite/wiki/Create-your-first-TestSuite) to using ***afterCreation()*** where we prepare the answers and loop over them in the run function. 
+In this example, we extended the functionally from [Create your first TestSuite](https://github.com/johnnymast/redbox-testsuite/wiki/Create-your-first-TestSuite) to using ```afterCreation()``` where we prepare the answers and loop over them in the run function. 
