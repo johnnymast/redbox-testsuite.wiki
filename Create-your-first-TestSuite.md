@@ -1,6 +1,6 @@
-First things first before we start. Think of a TestSuite as a collection of tests that will be run one by one and make up a score after the TestSuite has run. Every test within the TestSuite is responsible for the test scores (and optional motivations for the score).
+First things first before we start. A TestSuite is a collection of tests that will be run one by one and make up a score after all tests have run. Every test within the TestSuite is responsible for the test scores (and optional motivations for the score).
 
-Every TestSuite you create will extend the ***Redbox\Testsuite\TestSuite*** base class. The TestSuite class uses the Observer pattern ([more information here](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) that allows you to add (or detach) tests to your test suite.
+Every TestSuite you create will extend the ```Redbox\Testsuite\TestSuite``` base class. The TestSuite class uses the Observer pattern ([more info](https://designpatternsphp.readthedocs.io/en/latest/Behavioral/Observer/README.html)) that allows you to add (or detach) tests on your TestSuite.
 
 ## Create your first TestSuite
 
@@ -20,7 +20,7 @@ While the TestSuite class provides the most basic functionally for your testing 
 
 ### Create and Attach your first test
 
-Every test will have to extend the Abstract class ***Redbox\Testsuite\TestCase***. This abstract class requires you to add 2 properties and 1 method to your instance of the class.
+Every test will have to extend the Abstract class ```Redbox\Testsuite\TestCase```. This abstract class requires you to add 2 properties and 1 method to your instance of the class.
 
 ```php
 protected int $minscore = 0;
@@ -82,7 +82,7 @@ class EmptyTest extends TestCase
 
 Let's start by writing out the first functional test and attach it to the TestSuite. The test below will have an extra function called ```checkAnswer()``` that will increase the score by 1 if the passed parameter ```$correct``` was true or does nothing if ```$correct``` was false.
 
-(This is SingleTestCase.php from the examples folder)
+_(This is SingleTestCase.php from the examples folder)_
 
 ```php
 <?php
@@ -116,7 +116,7 @@ class SingleTestCase extends TestCase
 {
 
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * min reachable score is.
      *
      * @var int
@@ -124,7 +124,7 @@ class SingleTestCase extends TestCase
     protected int $minscore = 0;
 
     /**
-     * Tell the TesCase what the
+     * Tell the TestCase what the
      * max reachable score is.
      *
      * @var int
