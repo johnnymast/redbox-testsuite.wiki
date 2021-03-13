@@ -271,3 +271,4 @@ Array
 
 )
 ```
+_Out from Result.php in the examples directory._
