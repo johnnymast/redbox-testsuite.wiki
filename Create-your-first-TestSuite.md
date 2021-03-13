@@ -238,8 +238,6 @@ $suite->detach($test);
 
 The TestSuite has a function that allows you to get all the answers from the test. This function is called ```getAnswers()```. This function returns an array of answers and motivations given in tests. 
 
-_See Result.php in the examples for more information
-
 ```php
 print_r($suite->getAnswers());
 ```
